@@ -1,0 +1,45 @@
+[
+  {
+    "stepTitle": "个人邮箱服务",
+    "items": [
+      {
+        "type": "tips",
+        "helpText": "首次启动需要联网下载基础镜像和依赖。请保管好配对码，远程访问请配置 HTTPS。"
+      },
+      {
+        "type": "password",
+        "field": "wizard_pair",
+        "label": "NAS 配对码（16 至 96 位字母、数字、下划线或连字符）",
+        "rules": [
+          {
+            "required": true,
+            "message": "请设置配对码"
+          },
+          {
+            "pattern": "^[A-Za-z0-9_-]{16,96}$",
+            "message": "请核对长度与字符"
+          }
+        ]
+      },
+      {
+        "type": "tips",
+        "helpText": "可选：启用 Outlook / Microsoft 365 时请完整填写以下三项。在 Microsoft Entra 注册 Web 回调：HTTPS 访问地址 + /oauth/callback。"
+      },
+      {
+        "type": "text",
+        "field": "wizard_url",
+        "label": "HTTPS 访问地址（例如 https://mail.example.com）"
+      },
+      {
+        "type": "text",
+        "field": "wizard_app",
+        "label": "Microsoft 应用程序（客户端）ID"
+      },
+      {
+        "type": "password",
+        "field": "wizard_secret",
+        "label": "Microsoft 客户端密钥值"
+      }
+    ]
+  }
+]

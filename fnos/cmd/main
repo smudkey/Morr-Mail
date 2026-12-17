@@ -1,0 +1,9 @@
+#!/bin/bash
+case "$1" in
+    start|stop) exit 0 ;;
+    status)
+        state=$(docker inspect -f '{{.State.Health.Status}}' nas-mail-fnos 2>/dev/null)
+        if [[ "$state" == healthy ]]; then exit 0; fi
+        exit 3 ;;
+    *) exit 1 ;;
+esac

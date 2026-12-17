@@ -1,0 +1,33 @@
+{
+  "name": "NAS Mail 个人智能邮箱",
+  "short_name": "NAS Mail",
+  "display": "standalone",
+  "background_color": "#eff5ff",
+  "theme_color": "#eff5ff",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "继续草稿",
+      "url": "/#drafts"
+    },
+    {
+      "name": "查看日程",
+      "url": "/#calendar"
+    },
+    {
+      "name": "待办跟进",
+      "url": "/#tasks"
+    },
+    {
+      "name": "提醒中心",
+      "url": "/#notifications"
+    }
+  ]
+}

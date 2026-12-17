@@ -1,0 +1,10 @@
+From: rail@nas.example
+To: me@nas.example
+Message-ID: <agent-alpha6-6@nas.example>
+Subject: International train invoice
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Invoice #RX9981
+Total paid USD 39.90

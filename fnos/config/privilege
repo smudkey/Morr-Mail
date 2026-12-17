@@ -1,0 +1,5 @@
+{
+ "defaults":{"run-as":"package"},
+ "username":"nas-mail",
+ "groupname":"nas-mail"
+}

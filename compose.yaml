@@ -1,0 +1,27 @@
+services:
+  mail:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      NAS_TOKEN: ${NAS_TOKEN:?Set NAS_TOKEN in .env}
+      NAS_CALDAV_URL: ${NAS_CALDAV_URL:-}
+      NAS_CALDAV_ACCOUNT: ${NAS_CALDAV_ACCOUNT:-local}
+      NAS_CALDAV_USER: ${NAS_CALDAV_USER:-}
+      NAS_CALDAV_PASSWORD: ${NAS_CALDAV_PASSWORD:-}
+      NAS_PUSH_CONTACT: ${NAS_PUSH_CONTACT:-}
+      NAS_SAMPLES: ${NAS_SAMPLES:-0}
+      TZ: Asia/Shanghai
+      NAS_PUBLIC_URL: ${NAS_PUBLIC_URL:-http://127.0.0.1:8787}
+      NAS_GOOGLE_CLIENT_ID: ${NAS_GOOGLE_CLIENT_ID:-}
+      NAS_GOOGLE_CLIENT_SECRET: ${NAS_GOOGLE_CLIENT_SECRET:-}
+      NAS_MICROSOFT_CLIENT_ID: ${NAS_MICROSOFT_CLIENT_ID:-}
+      NAS_MICROSOFT_CLIENT_SECRET: ${NAS_MICROSOFT_CLIENT_SECRET:-}
+    volumes:
+      - ${NAS_DATA_DIR:-./data}:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8787/health/ready')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

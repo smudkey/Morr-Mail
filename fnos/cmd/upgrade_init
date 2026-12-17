@@ -1,0 +1,18 @@
+#!/bin/bash
+set -eu
+: "${TRIM_PKGVAR:?}" "${TRIM_OLD_APPVER:?}"
+if [[ ! -f "$TRIM_PKGVAR/data/mail.db" ]]; then exit 0; fi
+if [[ ! -f "$TRIM_PKGVAR/data/device.key" ]]; then
+    echo "缺少原始数据密钥，升级已停止" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+fi
+backup="/backups/before-$TRIM_OLD_APPVER-$(date -u +%Y%m%dT%H%M%SZ)-$$"
+run_old(){
+    docker run --rm --network none --user "$TRIM_UID:$TRIM_GID" \
+      -v "$TRIM_PKGVAR/data:/data" -v "$TRIM_PKGVAR/backups:/backups" \
+      "nas-mail-fnos:$TRIM_OLD_APPVER" python -m server.backup "$1" "$backup"
+}
+if ! run_old backup || ! run_old drill; then
+    echo "旧版本快照或恢复演练失败，已停止升级。请检查旧镜像、Docker 权限和空间。" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+fi

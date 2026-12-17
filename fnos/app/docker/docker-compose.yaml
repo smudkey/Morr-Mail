@@ -1,0 +1,24 @@
+services:
+  mail:
+    image: nas-mail-fnos:${TRIM_APPVER}
+    build:
+      context: .
+    pull_policy: build
+    container_name: nas-mail-fnos
+    user: "${TRIM_UID}:${TRIM_GID}"
+    restart: unless-stopped
+    ports:
+      - "${TRIM_SERVICE_PORT}:8787"
+    env_file:
+      - "${TRIM_PKGVAR}/nas.env"
+    environment:
+      NAS_SAMPLES: "0"
+      TZ: Asia/Shanghai
+    volumes:
+      - "${TRIM_PKGVAR}/data:/data"
+      - "${TRIM_PKGVAR}/backups:/backups"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8787/health/ready')"]
+      timeout: 5s
+      interval: 30s
+      retries: 3

@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+fnos/cmd/* text eol=lf
+android/gradlew text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.eml -text
+*.png binary
+*.webp binary
+*.jpg binary
+*.jar binary

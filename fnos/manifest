@@ -1,0 +1,13 @@
+appname=nas-mail
+version=0.1.28
+display_name=NAS Mail
+desc=个人多邮箱工作台、日程与离线资料库。首次安装需联网构建镜像。
+source=thirdparty
+platform=all
+maintainer=NAS Mail
+distributor=NAS Mail
+desktop_uidir=ui
+desktop_applaunchname=nas-mail.main
+service_port=8787
+checkport=true
+ctl_stop=true

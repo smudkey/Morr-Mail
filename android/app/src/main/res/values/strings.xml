@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Morr Mail</string>
+    <string name="title_activity_main">Morr Mail</string>
+    <string name="package_name">cn.nasmail.personal</string>
+    <string name="custom_url_scheme">cn.nasmail.personal</string>
+    <string name="morr_client_id_title">Microsoft 应用程序（客户端）ID</string>
+</resources>

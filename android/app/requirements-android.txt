@@ -1,0 +1,11 @@
+fastapi==0.115.14
+pydantic==1.10.22
+cryptography==42.0.8
+httpx==0.28.1
+icalendar==6.3.2
+tzdata
+python-dateutil>=2.9,<3
+pypdf>=5,<7
+python-multipart==0.0.20
+beautifulsoup4>=4.13,<5
+certifi

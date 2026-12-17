@@ -1,0 +1,31 @@
+#!/bin/bash
+set -eu
+umask 077
+: "${TRIM_PKGVAR:?}"
+mkdir -p "$TRIM_PKGVAR/data" "$TRIM_PKGVAR/backups"
+if [[ ! "${wizard_pair:-}" =~ ^[A-Za-z0-9_-]{16,96}$ ]]; then
+    echo "请核对 NAS 配对码格式" > "$TRIM_TEMP_LOGFILE"
+    exit 1
+fi
+url="${wizard_url:-}"
+app="${wizard_app:-}"
+secret="${wizard_secret:-}"
+if [[ -n "$url$app$secret" ]]; then
+    url="${url%/}"
+    port="${url#https://}"
+    port="${port##*:}"
+    if [[ ! "$url" =~ ^https://[a-zA-Z0-9]([a-zA-Z0-9.-]*[a-zA-Z0-9])?(:[1-9][0-9]{0,4})?$ ]] ||
+       [[ "$url" == https://*:* && "$port" -gt 65535 ]] ||
+       [[ ! "$app" =~ ^[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}$ ]] ||
+       [[ ! "$secret" =~ ^[A-Za-z0-9._~+/-]{1,512}$ ]]; then
+        echo "请核对 Microsoft 的 HTTPS 访问地址、应用 ID 和密钥，或全部留空" > "$TRIM_TEMP_LOGFILE"
+        exit 1
+    fi
+fi
+{
+    printf 'NAS_TOKEN=%s\n' "$wizard_pair"
+    if [[ -n "$app" ]]; then
+        printf 'NAS_PUBLIC_URL=%s\nNAS_MICROSOFT_CLIENT_ID=%s\nNAS_MICROSOFT_CLIENT_SECRET=%s\n' "$url" "$app" "$secret"
+    fi
+} > "$TRIM_PKGVAR/nas.env.new"
+mv -f "$TRIM_PKGVAR/nas.env.new" "$TRIM_PKGVAR/nas.env"

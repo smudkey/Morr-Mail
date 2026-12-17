@@ -1,0 +1,31 @@
+From: organizer@example.org
+To: me@nas.example
+Subject: =?utf-8?b?56CU5Y+R5ZCM5q2l5ZGo5LyaIMK3IOacrOWcsOa1i+ivlemCgOivtw==?=
+Message-ID: <calendar-alpha5@nas.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2901395088007665745=="
+
+--===============2901395088007665745==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+5pys5Zyw5L2T6aqM77ya5LuO6YKA6K+35Lit5omT5byA5Lu75oSP5LiA5Zy677yM5p+l55yL5pe2
+5Yy644CB5L+u5pS55o+Q6YaS5oiW5ryU57uD562U5aSN44CCDQo=
+
+--===============2901395088007665745==
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invite.ics"
+Content-Type: text/calendar; method="REQUEST"
+MIME-Version: 1.0
+
+QkVHSU46VkNBTEVOREFSDQpQUk9ESUQ6LS8vTkFTIE1haWwvL0RlbW8vL0NODQpWRVJTSU9OOjIu
+MA0KTUVUSE9EOlJFUVVFU1QNCkJFR0lOOlZFVkVOVA0KVUlEOnJldmlldy01NUBuYXMuZXhhbXBs
+ZQ0KU1VNTUFSWTrnoJTlj5HlkIzmraXlkajkvJoNCkRUU1RBTVA6MjAyNjEyMTZUMDYwMDAwWg0K
+RFRTVEFSVDtUWklEPUFtZXJpY2EvTmV3X1lvcms6MjAyNzAzMDdUMDkwMDAwDQpEVEVORDtUWklE
+PUFtZXJpY2EvTmV3X1lvcms6MjAyNzAzMDdUMTAwMDAwDQpSUlVMRTpGUkVRPVdFRUtMWTtDT1VO
+VD00DQpERVNDUklQVElPTjrmoLjlr7nkuqTku5jojIPlm7TjgIHkuqflk4Hov5vlsZXlkozkuIvl
+kajlt6XkvZzlronmjpLjgIINCk9SR0FOSVpFUjptYWlsdG86b3JnYW5pemVyQGV4YW1wbGUub3Jn
+DQpBVFRFTkRFRTtSU1ZQPVRSVUU6bWFpbHRvOm1lQG5hcy5leGFtcGxlDQpMT0NBVElPTjrop4bp
+opHkvJrorq4NClNFUVVFTkNFOjINCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVINCg==
+
+--===============2901395088007665745==--

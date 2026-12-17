@@ -1,0 +1,12 @@
+fastapi==0.115.14
+uvicorn==0.34.3
+cryptography>=44,<49
+httpx==0.28.1
+icalendar>=6.3,<7
+tzdata>=2025.1
+python-dateutil>=2.9,<5
+python-multipart>=0.0.20
+beautifulsoup4>=4.13,<5
+pypdfium2>=4.30,<6
+Pillow>=11.3,<13
+psutil>=6.1,<8
