@@ -21,6 +21,10 @@ android/local.properties
 *.sqlite*
 *.db-*
 *.pem
+*.crt
+*.cer
+*.csr
+*.dpapi
 *.p12
 *.pfx
 *.jks

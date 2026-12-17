@@ -2,7 +2,7 @@
 
 在一个工作台里处理邮件、日程、跟进和附件。**Morr Mail** 在 Windows 和 Android 上独立运行；**NAS Mail** 可通过 Web、Docker 或飞牛 fnOS 自托管。两款客户端都不依赖 NAS，未配置大模型也能收发邮件、检索和管理任务。
 
-**[Windows 下载](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Windows-x64.zip) · [Android APK](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Android.apk) · [正式版 v1.0.0](https://github.com/smudkey/Morr-Mail/releases/tag/v1.0.0)** · [界面截图](#界面截图) · [功能与更新汇总](#功能与更新汇总) · [快速启动](#快速启动) · [MIT 许可](LICENSE)
+**[Windows 下载](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Windows-x64.zip) · [Android APK](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Android.apk) · [飞牛签名包](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/NAS-Mail-fnOS-1.0.0.fpk) · [正式版 v1.0.0](https://github.com/smudkey/Morr-Mail/releases/tag/v1.0.0)** · [界面截图](#界面截图) · [功能与更新汇总](#功能与更新汇总) · [快速启动](#快速启动) · [MIT 许可](LICENSE)
 
 [![双栏收件箱：左侧浏览来信，右侧查看拍摄安排、附件和回复入口](docs/screenshots/inbox.png)](docs/screenshots/inbox.png)
 
@@ -13,9 +13,10 @@
 | Windows x64 | [下载独立版](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Windows-x64.zip) | 解压整个目录，运行 `Morr Mail.exe`。需要 WebView2 Runtime，无需安装 Python。 |
 | Android | [下载 Android APK](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Android.apk) | Android 7.0 及以上，支持 arm64-v8a 和 x86_64。[安装与构建](docs/Morr-Mail.md#android) · [源码工程](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Android-source.zip) |
 | Web | [下载 Web 运行包](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/NAS-Mail-Web.zip) | 内含已构建前端与 Python 服务。Windows 可运行 `start.cmd`。 |
-| Docker / 飞牛 fnOS | [完整源码](https://github.com/smudkey/Morr-Mail/archive/refs/tags/v1.0.0.zip) | [Docker 部署](#nas-部署) · [飞牛安装与升级](docs/飞牛安装与升级.md) |
+| 飞牛 fnOS | [下载已签名 FPK](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/NAS-Mail-fnOS-1.0.0.fpk) | 启用 Docker，在应用中心选择「手动安装」。首次安装需要联网。[安装与升级](docs/飞牛安装与升级.md) |
+| Docker | [完整源码](https://github.com/smudkey/Morr-Mail/archive/refs/tags/v1.0.0.zip) | [Docker 部署](#nas-部署) |
 
-[校验下载文件](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/SHA256SUMS.txt) · [邮箱与模型接入](docs/Morr-Mail.md) · [工作日演示](docs/工作日演示与测试.md)
+[飞牛 FPK 校验值](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/NAS-Mail-fnOS-1.0.0.fpk.sha256) · [其他下载文件校验值](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/SHA256SUMS.txt) · [邮箱与模型接入](docs/Morr-Mail.md) · [工作日演示](docs/工作日演示与测试.md)
 
 ## 界面截图
 
