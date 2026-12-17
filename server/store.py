@@ -9,7 +9,7 @@ from pathlib import Path
 from cryptography.fernet import Fernet
 from fastapi import HTTPException
 
-VERSION = "0.1.0-alpha.28"
+VERSION = "1.0.0"
 ROOT = Path(__file__).resolve().parents[1]
 DATA = Path(os.environ.get("NAS_DATA", ROOT / "data"))
 

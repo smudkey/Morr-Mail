@@ -9,6 +9,12 @@ using System.Windows.Forms;
 using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 
+[assembly: System.Reflection.AssemblyProduct("Morr Mail")]
+[assembly: System.Reflection.AssemblyTitle("Morr Mail")]
+[assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersion("1.0.0")]
+
 internal sealed class MorrMail : Form {
     const string Home = "http://127.0.0.1:18787";
     static readonly string Root = AppDomain.CurrentDomain.BaseDirectory;

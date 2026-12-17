@@ -10,13 +10,19 @@ Windows 和 Android 各自运行一个邮箱，邮件、日程、草稿、附件
 
 ## Android
 
-当前提供源码，不含 APK。需要 JDK 17、Android SDK 35、Python 3.12 和 Node.js 22。首次构建需联网获取 Gradle、Maven 和 Python 依赖。解压源码后在根目录运行 npm ci、npm run android，设置 ANDROID_HOME 或自行创建 android/local.properties，在 android 目录执行：
+下载 [Morr Mail 正式版 APK](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Android.apk)，在 Android 7.0 或更新系统中打开安装。应用包名为 `cn.nasmail.personal`。如果以前安装过开发调试包，签名不同会导致无法覆盖安装。请先导出重要草稿、邮件及资料，再决定是否卸载旧包。卸载会清除应用私有数据。
+
+首次打开，点右上角「快捷入口与提醒」→「设置」→「邮箱」。下图为 Android 15 模拟器实际安装界面。
+
+<img src="screenshots/android-setup.png" alt="Morr Mail 安卓版添加邮箱" width="300">
+
+从源码构建需要 JDK 17、Android SDK 35、Python 3.12 和 Node.js 22。首次构建需联网获取 Gradle、Maven 和 Python 依赖。解压源码后在根目录运行 npm ci、npm run android，设置 ANDROID_HOME 或自行创建 android/local.properties，在 android 目录执行：
 
 ```powershell
 .\gradlew.bat :app:compileDebugJavaWithJavac :app:generateDebugPythonRequirements :app:mergeDebugPythonSources
 ```
 
-目标 arm64-v8a、x86_64。手机使用应用私有目录和进程内邮件引擎。清除应用数据或卸载会清除本机记录。手机端历史回填默认每个目录每轮 10 封，系统内存使用率达到 85% 时暂停历史回填。新邮件优先，设置 → 邮箱可调整资源限制。
+以上命令验证编译；要自行构建 APK，可执行 `./gradlew :app:assembleRelease` 并使用自己的 Android 发布密钥签名。目标 arm64-v8a、x86_64。手机使用应用私有目录和进程内邮件引擎。清除应用数据或卸载会清除本机记录。手机端历史回填默认每个目录每轮 10 封，系统内存使用率达到 85% 时暂停历史回填。新邮件优先，设置 → 邮箱可调整资源限制。
 
 ## 快速连接
 
