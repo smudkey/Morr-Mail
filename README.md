@@ -4,7 +4,7 @@
 
 **[Windows 下载](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Windows-x64.zip) · [Android APK](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/Morr-Mail-Android.apk) · [飞牛签名包](https://github.com/smudkey/Morr-Mail/releases/download/v1.0.0/NAS-Mail-fnOS-1.0.0.fpk) · [正式版 v1.0.0](https://github.com/smudkey/Morr-Mail/releases/tag/v1.0.0)** · [界面截图](#界面截图) · [功能与更新汇总](#功能与更新汇总) · [快速启动](#快速启动) · [MIT 许可](LICENSE)
 
-[![双栏收件箱：左侧浏览来信，右侧查看拍摄安排、附件和回复入口](docs/screenshots/inbox.png)](docs/screenshots/inbox.png)
+[![Morr Mail 工作台首页：下一场会议、日程冲突、任务进度和待处理事项](docs/screenshots/workspace.png)](docs/screenshots/workspace.png)
 
 ## 选择运行方式
 
@@ -36,9 +36,9 @@
 
 ### 从邮件到日程与任务
 
-| 工作台与下一场会议 | 工作周与冲突日程 |
+| 双栏收件箱与邮件预览 | 工作周与冲突日程 |
 | :---: | :---: |
-| [![工作台](docs/screenshots/workspace.png)](docs/screenshots/workspace.png) | [![工作周日历](docs/screenshots/calendar.png)](docs/screenshots/calendar.png) |
+| [![双栏收件箱：左侧浏览来信，右侧查看拍摄安排、附件和回复入口](docs/screenshots/inbox.png)](docs/screenshots/inbox.png) | [![工作周日历](docs/screenshots/calendar.png)](docs/screenshots/calendar.png) |
 | **跟进事项与等待回复** | **资料库与附件检索** |
 | [![跟进列表](docs/screenshots/follow.png)](docs/screenshots/follow.png) | [![资料库](docs/screenshots/library.png)](docs/screenshots/library.png) |
 
